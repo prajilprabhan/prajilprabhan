@@ -1,4 +1,9 @@
-# Hi, I'm Prajil P 👋
+<h1 align="center">Hi 👋, I'm Prajil P</h1>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&center=true&vCenter=true&width=600&lines=MCA+Student+at+RIT+Kottayam;Python+%7C+Java+%7C+Flutter+Developer;AI+%26+Machine+Learning+Enthusiast;Always+Learning+%7C+Always+Building" alt="Typing SVG" />
+</p>
+
 
 🎓 **MCA Student** at Rajiv Gandhi Institute of Technology (RIT), Kottayam  
 💻 Interested in **Software Development, Artificial Intelligence, Machine Learning, and Web Development**  

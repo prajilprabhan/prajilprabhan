@@ -53,12 +53,6 @@ A Django-based web application for managing courses, batches, exam registrations
 ### ❤️ Charity App
 A Flutter and Firebase-based mobile application developed for charity-related activities.
 
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=prajilprabhan&show_icons=true&theme=transparent&cache_seconds=86400)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=prajilprabhan&layout=compact&theme=transparent&cache_seconds=86400)
-
 ## 🤝 Connect With Me
 
 [![GitHub](https://img.shields.io/badge/GitHub-prajilprabhan-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/prajilprabhan)

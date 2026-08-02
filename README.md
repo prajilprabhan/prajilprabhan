@@ -60,4 +60,20 @@ A Flutter and Firebase-based mobile application developed for charity-related ac
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Prajil_P-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prajilprabhan)
 ---
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=prajilprabhan&label=Profile+Views&color=0e75b6&style=for-the-badge" alt="Profile Views"/>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Snake Animation"/>
+</p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=prajilprabhan&label=Visitors&style=for-the-badge&color=brightgreen"/>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=250&section=header&text=Prajil%20P&fontSize=55&animation=twinkling"/>
+</p>
+
+
 ⭐ **Learning, building, and improving one project at a time.**

@@ -52,7 +52,13 @@ A Django-based web application for managing courses, batches, exam registrations
 
 ### ❤️ Charity App
 A Flutter and Firebase-based mobile application developed for charity-related activities.
+## LeetCode
 
+## 🧩 LeetCode
+
+<p align="center">
+  <img src="https://leetcard.jacoblin.cool/prajilprabhan?theme=dark&font=Karma" alt="LeetCode Stats" />
+</p>
 ## 🤝 Connect With Me
 
 [![GitHub](https://img.shields.io/badge/GitHub-prajilprabhan-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/prajilprabhan)

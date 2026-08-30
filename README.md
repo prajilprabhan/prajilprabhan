@@ -56,6 +56,8 @@ A Flutter and Firebase-based mobile application developed for charity-related ac
 
 ## 🧩 LeetCode
 
+
+[![LeetCode](https://img.shields.io/badge/LeetCode-Profile-orange?logo=leetcode)](https://leetcode.com/u/prajilprabhan/)
 <p align="center">
   <img src="https://leetcard.jacoblin.cool/prajilprabhan?theme=dark&font=Karma" alt="LeetCode Stats" />
 </p>
